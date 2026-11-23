@@ -16,6 +16,6 @@ If you’re reporting a problem, include:
 
 ## Finding an export
 
-On iPhone or iPad, the share sheet lets you choose where the file goes. If you used **Save to Files**, look in the folder you selected in Files. For an exported image saved with **Save Image**, look in Photos. On Mac, check the folder you chose in the save panel.
+On iPhone or iPad, the share sheet lets you choose where the file goes. If you used **Save to Files**, look in the folder you selected in Files. For an exported image saved with **Save Image**, look in Photos. On Mac, check the folder you chose in the save panel. When you copy pose JSON from the app, paste it into a document or another app to keep a copy.
 
 [Mannequin Pro home](https://lowekeyflexin.github.io/mannequin-pro/) · [Privacy Policy](https://lowekeyflexin.github.io/mannequin-pro/PRIVACY_POLICY)
