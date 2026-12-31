@@ -9,7 +9,7 @@ permalink: /PRIVACY_POLICY.html
 
 **Developer** Aaron Lowe
 
-**Platforms** iPhone, iPhone Duo, iPad, and Mac
+**Platforms** iPhone Duo, iPhone, iPad, and Mac
 
 ## Data collection
 
