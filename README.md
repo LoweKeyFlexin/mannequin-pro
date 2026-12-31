@@ -18,7 +18,7 @@ Mannequin Pro is a 3D figure posing, timeline animation, and anatomy reference s
 
 - **Start simple, go deep:** Pose a classic artist mannequin with joint rotation, full-limb IK drag, and hand/foot pins. Tap Clean Full Screen to hide every control while you draw.
 - **208 real poses & custom saves:** Browse standing, sitting, floor, daily life, gesture, sports, dance, and action poses, or save your own custom poses with 3D thumbnails.
-- **Props, colors & 16 body sizes:** Give figures a ball, mug, book, staff, sword, cap, beanie, or fedora in 6 colors, with tilt, size, and grip adjustments across 16 body builds.
+- **Props, colors & 16 body sizes:** Give figures a ball, mug, book, ring, staff, sword, cap, beanie, or fedora in 6 colors, with tilt, size, and grip adjustments across 16 body builds.
 - **14 preconfigured scenes & two figures:** Load solo or two-figure Scene Studies with benches, stools, chairs, tables, rails, and steps.
 - **Ragdoll & 8-pose timeline:** Drop a figure under gravity and freeze any moment into a pose, or scrub up to 8 poses in 3D.
 - **Built for iPhone Duo:** Work one-handed on the cover screen with the side rail, open two panels side by side when unfolded, prop it halfway on your desk in Laptop Mode, or hold it open in Book Mode.
