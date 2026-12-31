@@ -9,11 +9,11 @@ permalink: /PRIVACY_POLICY.html
 
 **Developer** Aaron Lowe
 
-**Platforms** iPhone, iPad, and Mac
+**Platforms** iPhone, iPhone Duo, iPad, and Mac
 
 ## Data collection
 
-Mannequin Pro works offline and requires no account. The posing and export tools make no network requests. The app collects no personal data, analytics, diagnostics, or identifiers and shares no user data with third parties. It contains no advertising or tracking. If you choose to open a support or privacy link, your browser opens the public website.
+Mannequin Pro requires no account. The app collects no personal data, analytics, diagnostics, or identifiers and shares no user data with third parties. It contains no advertising or tracking. If you choose to open a support or privacy link, your browser opens the public website.
 
 ## Poses and exports
 
